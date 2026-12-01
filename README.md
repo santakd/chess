@@ -8,6 +8,7 @@ Welcome to Chess repo — where strategy meets code, and every move tells a stor
 
 
 This isn’t just another chess game.
+
 It’s a fully playable engine + a deep-dive analysis system that asks:
 
 > *Why* was that move brilliant?
